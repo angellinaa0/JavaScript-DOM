@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2 class="logo">IMPERIUM FILMS</h2>
+
+  <nav>
+    <a href="index.html">Главная</a>
+    <a href="movies.html">Каталог</a>
+    <a href="contact.html">Регистрация/вход</a>
+  </nav>
+</header>
+
+<section class="catalog">
+
+  <h1>Каталог фильмов</h1>
+
+  <!-- ПОИСК -->
+  <input type="text" placeholder="Поиск фильма..." class="search">
+
+  <!-- КАРТОЧКИ -->
+  <div class="movies-grid">
+
+    <div class="movie-card">
+      <img src="pro.jpg">
+      <h3>проект «конец света»</h3>
+    </div>
+
+    <div class="movie-card">
+      <img src="prada.jpg">
+      <h3>Дьявол носит Prada 2</h3>
+    </div>
+
+    <div class="movie-card">
+      <img src="7.webp">
+      <h3>Крик 7</h3>
+    </div>
+
+    <div class="movie-card">
+      <img src="gor.png">
+      <h3>Горнечная</h3>
+    </div>
+
+    <div class="movie-card">
+      <img src="55.jpg">
+      <h3>супер девушка</h3>
+    </div>
+
+    <div class="movie-card">
+      <img src="ver.jpg">
+      <h3>Вершина</h3>
+    </div>
+
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+
+<div id="moviePopup" class="popup">
+
+  <div class="popup-content">
+
+    <h2 id="popupTitle"></h2>
+
+    <p id="popupText">
+      Описание фильма
+    </p>
+
+    <button id="closeMoviePopup">
+      Закрыть
+    </button>
+
+  </div>
+
+</div>
+</body>
+</html>
